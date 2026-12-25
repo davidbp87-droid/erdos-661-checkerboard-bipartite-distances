@@ -1,0 +1,10 @@
+{
+  "problem": 661,
+  "prize_usd": 50,
+  "class": "PARTIAL finite upper-bound table, not complete, not prize-eligible",
+  "construction": "checkerboard bipartition of LxL grid, L even, n=L^2/2 each side",
+  "max_L": 2000,
+  "n_at_max": 2000000,
+  "distinct_cross_distances_at_max": 557990,
+  "ratio_to_n_over_sqrt_log_n_at_max": 1.0627
+}
