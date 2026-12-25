@@ -14,3 +14,5 @@ AI disclosure: Muse (Meta) Spark 1.3 developed the mathematics, code and this pa
 
 ## Reproduce
 Run `./run.sh` from a clean copy. It regenerates the data and runs the independent verifier, including negative controls.
+
+Repository: https://github.com/davidbp87-droid/erdos-661-checkerboard-bipartite-distances
